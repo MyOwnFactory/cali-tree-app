@@ -1,1 +1,1 @@
-{"name":"cali-tree","version":"r9","git_sha":"1c36e4a","features":[{"id":"F-048","title":"Skill-Katalog und Skill-Tree","enabled":true},{"id":"F-049","title":"Sätze und Wiederholungen loggen","enabled":true}]}
+{"name":"cali-tree","version":"r12","git_sha":"1afa077","features":[{"id":"F-048","title":"Skill-Katalog und Skill-Tree","enabled":true},{"id":"F-049","title":"Sätze und Wiederholungen loggen","enabled":true},{"id":"F-050","title":"Halte-Timer mit Tönen","enabled":true}]}
