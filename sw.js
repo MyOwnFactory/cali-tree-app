@@ -1,5 +1,5 @@
-const FILES = ["assets/index-DZe1BUHY.css","assets/index-lFR0Cuw0.js","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
-const VERSION = "25a047eeb24ddc7a";
+const FILES = ["assets/index-CDMdFqyc.js","assets/index-DiUew2hU.css","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
+const VERSION = "c71b084dee53c4d4";
 // Service worker. The build puts `const FILES` (every file of the build) and `const VERSION` in front of this
 // (offlinePlugin in vite.config.mts).
 //
